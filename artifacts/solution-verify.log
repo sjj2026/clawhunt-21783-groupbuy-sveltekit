@@ -1,0 +1,112 @@
+TAP version 13
+# Subtest: t00 工程真实性、公开依赖声明、反符号链接与断言完整性
+ok 1 - t00 工程真实性、公开依赖声明、反符号链接与断言完整性
+  ---
+  duration_ms: 86.342844
+  type: 'test'
+  ...
+# Subtest: t01 tierPrice 阶梯档位边界与随机参数对拍
+ok 2 - t01 tierPrice 阶梯档位边界与随机参数对拍
+  ---
+  duration_ms: 333.417096
+  type: 'test'
+  ...
+# Subtest: t02 quoteOrder 合并同商品、阶梯与整单满减、深冻结不可变与随机对拍
+ok 3 - t02 quoteOrder 合并同商品、阶梯与整单满减、深冻结不可变与随机对拍
+  ---
+  duration_ms: 337.922073
+  type: 'test'
+  ...
+# Subtest: t03 formatYuan 金额格式化精度与边界
+ok 4 - t03 formatYuan 金额格式化精度与边界
+  ---
+  duration_ms: 327.467285
+  type: 'test'
+  ...
+# Subtest: t04 inventory 预留/释放错误码与失败原子性
+ok 5 - t04 inventory 预留/释放错误码与失败原子性
+  ---
+  duration_ms: 350.712375
+  type: 'test'
+  ...
+# Subtest: t05 snapshot 实时无陈旧缓存、字典序排列、外部引用与返回隔离
+ok 6 - t05 snapshot 实时无陈旧缓存、字典序排列、外部引用与返回隔离
+  ---
+  duration_ms: 977.280686
+  type: 'test'
+  ...
+# Subtest: t06 GET /api/catalog 返回实时库存与商品元数据
+ok 7 - t06 GET /api/catalog 返回实时库存与商品元数据
+  ---
+  duration_ms: 356.91436
+  type: 'test'
+  ...
+# Subtest: t07 POST /api/orders 阶梯满减计价与状态码契约
+ok 8 - t07 POST /api/orders 阶梯满减计价与状态码契约
+  ---
+  duration_ms: 336.561365
+  type: 'test'
+  ...
+# Subtest: t08 POST /api/orders 非法输入/未知商品/超库存与整单原子回滚、不占订单号
+ok 9 - t08 POST /api/orders 非法输入/未知商品/超库存与整单原子回滚、不占订单号
+  ---
+  duration_ms: 344.873401
+  type: 'test'
+  ...
+# Subtest: t09 取消订单释放库存、重复取消幂等不重复加库存、不存在返回 404
+ok 10 - t09 取消订单释放库存、重复取消幂等不重复加库存、不存在返回 404
+  ---
+  duration_ms: 356.367644
+  type: 'test'
+  ...
+# Subtest: t10 多轮随机下单/取消业务流与独立模型全状态对拍（防硬编码特判）
+ok 11 - t10 多轮随机下单/取消业务流与独立模型全状态对拍（防硬编码特判）
+  ---
+  duration_ms: 1087.902937
+  type: 'test'
+  ...
+# Subtest: t11 +page.server.js load 契约与 API 库存实时联动
+ok 12 - t11 +page.server.js load 契约与 API 库存实时联动
+  ---
+  duration_ms: 382.816278
+  type: 'test'
+  ...
+# Subtest: t12 +page.svelte 真实编译与 AST 带 key EachBlock 契约
+ok 13 - t12 +page.svelte 真实编译与 AST 带 key EachBlock 契约
+  ---
+  duration_ms: 409.726867
+  type: 'test'
+  ...
+# Subtest: t13 SSR 渲染真实输出 DOM 契约（多组 props 逐一核验）
+ok 14 - t13 SSR 渲染真实输出 DOM 契约（多组 props 逐一核验）
+  ---
+  duration_ms: 395.312159
+  type: 'test'
+  ...
+# Subtest: t14 SSR 空列表渲染 empty-state 且不渲染 product-card
+ok 15 - t14 SSR 空列表渲染 empty-state 且不渲染 product-card
+  ---
+  duration_ms: 363.264354
+  type: 'test'
+  ...
+# Subtest: t15 SSR 标题特殊字符经 Svelte 默认转义防 XSS 注入
+ok 16 - t15 SSR 标题特殊字符经 Svelte 默认转义防 XSS 注入
+  ---
+  duration_ms: 595.914199
+  type: 'test'
+  ...
+# Subtest: t16 真实 SvelteKit vite build 生产构建通过
+ok 17 - t16 真实 SvelteKit vite build 生产构建通过
+  ---
+  duration_ms: 3952.488082
+  type: 'test'
+  ...
+1..17
+# tests 17
+# suites 0
+# pass 17
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 11100.398746

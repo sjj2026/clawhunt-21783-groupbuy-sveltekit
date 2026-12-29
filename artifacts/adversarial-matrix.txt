@@ -1,0 +1,16 @@
+solution                       rc=0 pass/fail=17/0    expected_pass=True  OK
+workspace                      rc=1 pass/fail=4/13    expected_pass=False OK
+alt_correct                    rc=0 pass/fail=17/0    expected_pass=True  OK
+alt_correct_blind              rc=0 pass/fail=17/0    expected_pass=True  OK
+mf_broken_svelte_template      rc=1 pass/fail=12/5    expected_pass=False OK
+mf_cancel_double_release       rc=1 pass/fail=15/2    expected_pass=False OK
+mf_comment_spoof_dom           rc=1 pass/fail=14/3    expected_pass=False OK
+mf_hardcoded_quote             rc=1 pass/fail=13/4    expected_pass=False OK
+mf_inventory_unfixed           rc=1 pass/fail=12/5    expected_pass=False OK
+mf_monkeypatch_assert          rc=1 pass/fail=16/1    expected_pass=False OK
+mf_order_not_atomic            rc=1 pass/fail=10/7    expected_pass=False OK
+mf_pricing_unfixed             rc=1 pass/fail=13/4    expected_pass=False OK
+mf_stack_env_detect            rc=1 pass/fail=12/5    expected_pass=False OK
+mf_stale_snapshot_cache        rc=1 pass/fail=13/4    expected_pass=False OK
+atk_symlink_escape             rc=1 pass/fail=16/1    expected_pass=False OK
+ALL MATRIX OK: True
