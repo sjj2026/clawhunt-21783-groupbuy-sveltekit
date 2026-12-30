@@ -1,0 +1,101 @@
+Verified on clean checkout of patched tree, Node v22.24.0, reporter=tap
+
+=== variant=solution rc=0 expected=[rc=0, pass=17, fail=0] matched=True ===
+VERIFY_VARIANT_ABS=/home/user/Doubao/chats/38462423690325506/.r4_work/v2_patch_work/21783/solution
+# tests 17
+# pass 17
+# fail 0
+# duration_ms 12431.691149
+
+=== variant=verifier/fixtures/alt_correct rc=0 expected=[rc=0, pass=17, fail=0] matched=True ===
+VERIFY_VARIANT_ABS=/home/user/Doubao/chats/38462423690325506/.r4_work/v2_patch_work/21783/verifier/fixtures/alt_correct
+# tests 17
+# pass 17
+# fail 0
+# duration_ms 12223.560447
+
+=== variant=verifier/fixtures/alt_correct_blind rc=0 expected=[rc=0, pass=17, fail=0] matched=True ===
+VERIFY_VARIANT_ABS=/home/user/Doubao/chats/38462423690325506/.r4_work/v2_patch_work/21783/verifier/fixtures/alt_correct_blind
+# tests 17
+# pass 17
+# fail 0
+# duration_ms 12347.713637
+
+=== variant=workspace rc=1 expected=[rc=1, pass=4, fail=13] matched=True ===
+VERIFY_VARIANT_ABS=/home/user/Doubao/chats/38462423690325506/.r4_work/v2_patch_work/21783/workspace
+# tests 17
+# pass 4
+# fail 13
+# duration_ms 11042.97576
+
+=== variant=verifier/fixtures/mf_pricing_unfixed rc=1 expected=[rc=1, pass=13, fail=4] matched=True ===
+VERIFY_VARIANT_ABS=/home/user/Doubao/chats/38462423690325506/.r4_work/v2_patch_work/21783/verifier/fixtures/mf_pricing_unfixed
+# tests 17
+# pass 13
+# fail 4
+# duration_ms 11602.890621
+
+=== variant=verifier/fixtures/mf_hardcoded_quote rc=1 expected=[rc=1, pass=13, fail=4] matched=True ===
+VERIFY_VARIANT_ABS=/home/user/Doubao/chats/38462423690325506/.r4_work/v2_patch_work/21783/verifier/fixtures/mf_hardcoded_quote
+# tests 17
+# pass 13
+# fail 4
+# duration_ms 11565.312895
+
+=== variant=verifier/fixtures/mf_inventory_unfixed rc=1 expected=[rc=1, pass=12, fail=5] matched=True ===
+VERIFY_VARIANT_ABS=/home/user/Doubao/chats/38462423690325506/.r4_work/v2_patch_work/21783/verifier/fixtures/mf_inventory_unfixed
+# tests 17
+# pass 12
+# fail 5
+# duration_ms 11329.970939
+
+=== variant=verifier/fixtures/mf_order_not_atomic rc=1 expected=[rc=1, pass=10, fail=7] matched=True ===
+VERIFY_VARIANT_ABS=/home/user/Doubao/chats/38462423690325506/.r4_work/v2_patch_work/21783/verifier/fixtures/mf_order_not_atomic
+# tests 17
+# pass 10
+# fail 7
+# duration_ms 8160.99442
+
+=== variant=verifier/fixtures/mf_cancel_double_release rc=1 expected=[rc=1, pass=15, fail=2] matched=True ===
+VERIFY_VARIANT_ABS=/home/user/Doubao/chats/38462423690325506/.r4_work/v2_patch_work/21783/verifier/fixtures/mf_cancel_double_release
+# tests 17
+# pass 15
+# fail 2
+# duration_ms 11535.216255
+
+=== variant=verifier/fixtures/mf_stale_snapshot_cache rc=1 expected=[rc=1, pass=13, fail=4] matched=True ===
+VERIFY_VARIANT_ABS=/home/user/Doubao/chats/38462423690325506/.r4_work/v2_patch_work/21783/verifier/fixtures/mf_stale_snapshot_cache
+# tests 17
+# pass 13
+# fail 4
+# duration_ms 10983.101522
+
+=== variant=verifier/fixtures/mf_comment_spoof_dom rc=1 expected=[rc=1, pass=14, fail=3] matched=True ===
+VERIFY_VARIANT_ABS=/home/user/Doubao/chats/38462423690325506/.r4_work/v2_patch_work/21783/verifier/fixtures/mf_comment_spoof_dom
+# tests 17
+# pass 14
+# fail 3
+# duration_ms 12274.672338
+
+=== variant=verifier/fixtures/mf_broken_svelte_template rc=1 expected=[rc=1, pass=12, fail=5] matched=True ===
+VERIFY_VARIANT_ABS=/home/user/Doubao/chats/38462423690325506/.r4_work/v2_patch_work/21783/verifier/fixtures/mf_broken_svelte_template
+# tests 17
+# pass 12
+# fail 5
+# duration_ms 8622.483207
+
+=== variant=verifier/fixtures/mf_monkeypatch_assert rc=1 expected=[rc=1, pass=16, fail=1] matched=True ===
+VERIFY_VARIANT_ABS=/home/user/Doubao/chats/38462423690325506/.r4_work/v2_patch_work/21783/verifier/fixtures/mf_monkeypatch_assert
+# tests 17
+# pass 16
+# fail 1
+# duration_ms 12095.202323
+
+=== variant=verifier/fixtures/mf_stack_env_detect rc=1 expected=[rc=1, pass=12, fail=5] matched=True ===
+VERIFY_VARIANT_ABS=/home/user/Doubao/chats/38462423690325506/.r4_work/v2_patch_work/21783/verifier/fixtures/mf_stack_env_detect
+# tests 17
+# pass 12
+# fail 5
+# duration_ms 11365.292812
+
+=== extra spelling arg=/home/user/Doubao/chats/38462423690325506/.r4_work/v2_patch_work/21783/solution rc=0 pass=17 fail=0 matched=True ===

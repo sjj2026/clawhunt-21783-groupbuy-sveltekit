@@ -31,5 +31,15 @@ if [ ! -f "$NM/svelte/package.json" ]; then
   exit 3
 fi
 
-SK_NODE_MODULES="$NM" VERIFY_VARIANT="$VARIANT" node --test "$PKG_DIR/verifier/verify.test.mjs"
+case "$VARIANT" in
+  /*) ABS_VARIANT="$VARIANT" ;;
+  *) ABS_VARIANT="$PKG_DIR/$VARIANT" ;;
+esac
+if [ ! -d "$ABS_VARIANT" ]; then
+  echo "invalid variant directory: $VARIANT (resolved: $ABS_VARIANT)" >&2
+  exit 2
+fi
+ABS_VARIANT="$(cd "$ABS_VARIANT" && pwd -P)"
+echo "VERIFY_VARIANT_ABS=$ABS_VARIANT"
+SK_NODE_MODULES="$NM" VERIFY_VARIANT="$ABS_VARIANT" node --test --test-reporter=tap "$PKG_DIR/verifier/verify.test.mjs"
 exit $?
